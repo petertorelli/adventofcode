@@ -65,11 +65,6 @@ sub part2 {
     do {
         %outputs = &process(keys %outputs);
     } while (keys %outputs > 0);
-
-    my $total = 0;
-    foreach (keys %global) {
-        $total += $_;
-    }
     print "Total ".sum(keys %global)."\n";
 }
 
